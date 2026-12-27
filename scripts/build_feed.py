@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 
 SHOW_URL = "https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/"
 OUT = Path("feed.xml")
+COVER_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover.jpg"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; GPolyGrooveRSS/1.0)"}
 DATE_RE = re.compile(r"/(20\d{2})(\d{2})(\d{2})-polychroniou\.mp3(?:$|\?)", re.I)
 KNOWN = [
@@ -131,9 +132,12 @@ def main():
     for tag, value in fields:
         ET.SubElement(channel, tag).text = value
 
+    ET.SubElement(channel, "itunes:image", {"href": COVER_URL})
+
     for url, data in sorted(items.items(), key=lambda pair: pair[1].get("pubDate", ""), reverse=True):
         item = ET.SubElement(channel, "item")
         ET.SubElement(item, "title").text = data["title"]
+        ET.SubElement(item, "itunes:image", {"href": COVER_URL})
         ET.SubElement(item, "link").text = SHOW_URL
         ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = url
         if data.get("pubDate"):

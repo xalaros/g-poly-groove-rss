@@ -190,7 +190,7 @@ def main():
 
         # ERT sometimes publishes the MP3 directly in archive-page metadata.
         for match in re.findall(
-            r'https?://[^"\\'\\s<>]+?\\.mp3(?:\\?[^"\\'\\s<>]*)?',
+            r"https?://[^\\s<>]+?\\.mp3(?:\\?[^\\s<>]*)?",
             page_html, re.I
         ):
             clean = match.rstrip("\\\\),;")
@@ -207,7 +207,7 @@ def main():
             continue
 
         for match in re.findall(
-            r'https?://[^"\\'\\s<>]+?\\.mp3(?:\\?[^"\\'\\s<>]*)?',
+            r"https?://[^\\s<>]+?\\.mp3(?:\\?[^\\s<>]*)?",
             response.text, re.I
         ):
             clean = match.rstrip("\\\\),;")

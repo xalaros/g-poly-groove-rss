@@ -155,6 +155,7 @@ def main():
     rss = ET.Element("rss", {
         "version": "2.0",
         "xmlns:itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
+        "xmlns:content": "http://purl.org/rss/1.0/modules/content/",
     })
     channel = ET.SubElement(rss, "channel")
     fields = [
@@ -181,6 +182,9 @@ def main():
         if data.get("pubDate"):
             ET.SubElement(item, "pubDate").text = data["pubDate"]
         ET.SubElement(item, "description").text = data["description"]
+        date_label = date.strftime("%d/%m/%Y") if date else "Επεισόδιο"
+        notes = '<p>' + data["description"] + '</p><p><img src="' + episode_cover + '" alt="G-Poly Groove — ' + date_label + '" /></p>'
+        ET.SubElement(item, "content:encoded").text = notes
         ET.SubElement(item, "enclosure", {"url": url, "length": "0", "type": "audio/mpeg"})
 
     ET.indent(rss, space="  ")

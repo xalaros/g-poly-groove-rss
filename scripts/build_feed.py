@@ -52,7 +52,7 @@ def make_master_cover():
         # Keep 3000x3000 pixels while targeting Apple's commonly recommended 512 KB limit.
         encoded = None
         chosen_quality = None
-        for quality in range(85, 39, -5):
+        for quality in range(85, 9, -5):
             buffer = io.BytesIO()
             image.save(buffer, format="JPEG", quality=quality, subsampling=2,
                        optimize=True, progressive=True)
@@ -62,10 +62,10 @@ def make_master_cover():
                 break
         if encoded is None:
             buffer = io.BytesIO()
-            image.save(buffer, format="JPEG", quality=35, subsampling=2,
+            image.save(buffer, format="JPEG", quality=8, subsampling=2,
                        optimize=True, progressive=True)
             encoded = buffer.getvalue()
-            chosen_quality = 35
+            chosen_quality = 8
         MASTER_COVER.write_bytes(encoded)
     print(f"Created {MASTER_COVER}: 3000x3000 JPEG, quality={chosen_quality}, "
           f"size={len(encoded)} bytes.")

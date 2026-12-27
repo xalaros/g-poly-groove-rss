@@ -5,6 +5,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 from urllib.parse import urljoin
 
 import requests
@@ -13,6 +15,8 @@ from bs4 import BeautifulSoup
 SHOW_URL = "https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/"
 OUT = Path("feed.xml")
 COVER_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover.jpg"
+COVERS_DIR = Path("covers")
+COVER_BASE_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; GPolyGrooveRSS/1.0)"}
 DATE_RE = re.compile(r"/(20\d{2})(\d{2})(\d{2})-polychroniou\.mp3(?:$|\?)", re.I)
 KNOWN = [
@@ -33,6 +37,38 @@ def episode_date(url):
         return datetime(*map(int, match.groups()), tzinfo=timezone.utc)
     except ValueError:
         return None
+
+
+def make_episode_cover(date):
+    """Create a date-stamped version of the show's master artwork."""
+    source = Path("cover.jpg")
+    if not source.exists():
+        raise FileNotFoundError("The master cover.jpg is missing.")
+    COVERS_DIR.mkdir(exist_ok=True)
+    output = COVERS_DIR / f"{date.strftime('%Y%m%d')}.jpg"
+    with Image.open(source) as original:
+        image = ImageOps.fit(original.convert("RGB"), (1400, 1400),
+                             method=Image.Resampling.LANCZOS)
+    overlay = Image.new("RGBA", image.size, (0, 0, 0, 0))
+    draw = ImageDraw.Draw(overlay)
+    band_top = 1110
+    draw.rectangle((0, band_top, 1400, 1400), fill=(18, 15, 13, 190))
+    font = ImageFont.truetype(
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 92
+    )
+    label = date.strftime("%d.%m.%Y")
+    bounds = draw.textbbox((0, 0), label, font=font, stroke_width=1)
+    text_width = bounds[2] - bounds[0]
+    text_height = bounds[3] - bounds[1]
+    x = (1400 - text_width) // 2
+    y = band_top + (290 - text_height) // 2 - bounds[1]
+    draw.text((x, y), label, font=font, fill=(255, 255, 255, 255),
+              stroke_width=1, stroke_fill=(0, 0, 0, 180))
+    Image.alpha_composite(image.convert("RGBA"), overlay).convert("RGB").save(
+        output, "JPEG", quality=92, optimize=True
+    )
+    return f"{COVER_BASE_URL}/{output.name}"
+
 
 def load_old_items():
     if not OUT.exists():
@@ -137,7 +173,9 @@ def main():
     for url, data in sorted(items.items(), key=lambda pair: pair[1].get("pubDate", ""), reverse=True):
         item = ET.SubElement(channel, "item")
         ET.SubElement(item, "title").text = data["title"]
-        ET.SubElement(item, "itunes:image", {"href": COVER_URL})
+        date = episode_date(url)
+        episode_cover = make_episode_cover(date) if date else COVER_URL
+        ET.SubElement(item, "itunes:image", {"href": episode_cover})
         ET.SubElement(item, "link").text = SHOW_URL
         ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = url
         if data.get("pubDate"):

@@ -28,10 +28,10 @@ jobs:
         run: python scripts/build_feed.py
       - name: Commit feed when changed
         run: |
-          if [ -f feed.xml ] && [ -n "$(git status --porcelain -- feed.xml covers/)" ]; then
+          if [ -f feed.xml ] && [ -n "$(git status --porcelain -- feed.xml covers/ cover-normalized.jpg)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add feed.xml covers/
+            git add feed.xml covers/ cover-normalized.jpg
             git commit -m "Update G-Poly Groove RSS feed"
             git push
           fi

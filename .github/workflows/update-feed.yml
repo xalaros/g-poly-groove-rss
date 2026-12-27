@@ -9,6 +9,10 @@ on:
       - "scripts/build_feed.py"
       - ".github/workflows/update-feed.yml"
 
+concurrency:
+  group: g-poly-groove-feed
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -34,5 +38,6 @@ jobs:
             git add feed.xml covers/ cover.jpg
             git rm -f cover-normalized.jpg || true
             git commit -m "Update G-Poly Groove RSS feed"
+            git pull --rebase origin main
             git push
           fi

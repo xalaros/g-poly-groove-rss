@@ -148,8 +148,7 @@ def discover_archive_pages(session):
         # a fixed number of archive pages.
         for a in soup.find_all("a", href=True):
             href = urljoin(page_url, a["href"]).split("#", 1)[0]
-            if ("ertecho.gr" in href and
-                    "/radio/kosmos/show/g-poly-groove/" in href and
+            if (href.startswith("https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/") and
                     re.search(r"/page/\d+/?$", href) and
                     href not in visited and href not in pending):
                 pending.append(href)
@@ -159,7 +158,7 @@ def discover_archive_pages(session):
                 rel = [rel]
             if "next" in [x.lower() for x in rel]:
                 href = urljoin(page_url, link["href"]).split("#", 1)[0]
-                if href not in visited and href not in pending:
+                if href.startswith("https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/") and href not in visited and href not in pending:
                     pending.append(href)
     print(f"Discovered {len(pages)} archive pages.")
     return pages
@@ -190,10 +189,10 @@ def main():
 
         # ERT sometimes publishes the MP3 directly in archive-page metadata.
         for match in re.findall(
-            r"https?://[^\\s<>]+?\\.mp3(?:\\?[^\\s<>]*)?",
+            r'https?://[^\s"<>]+\.mp3(?:\?[^\s"<>]*)?',
             page_html, re.I
         ):
-            clean = match.rstrip("\\\\),;")
+            clean = match.rstrip("\\),;")
             if "polychroniou" in clean.lower():
                 audio_urls.add(clean)
 
@@ -207,10 +206,10 @@ def main():
             continue
 
         for match in re.findall(
-            r"https?://[^\\s<>]+?\\.mp3(?:\\?[^\\s<>]*)?",
+            r'https?://[^\s"<>]+\.mp3(?:\?[^\s"<>]*)?',
             response.text, re.I
         ):
-            clean = match.rstrip("\\\\),;")
+            clean = match.rstrip("\\),;")
             if "polychroniou" in clean.lower():
                 audio_urls.add(clean)
 

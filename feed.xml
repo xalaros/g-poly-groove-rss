@@ -7,7 +7,7 @@
     <language>el-GR</language>
     <itunes:author>Γιώργος Πολυχρονίου</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover-normalized.jpg" />
+    <itunes:image href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover.jpg" />
     <itunes:category text="Music" />
     <atom:link href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/feed.xml" rel="self" type="application/rss+xml" />
     <podcast:guid>38b61a00-6e9f-50f0-b013-4adbf90f8ae0</podcast:guid>

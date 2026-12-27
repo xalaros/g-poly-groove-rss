@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>G-Poly Groove — Γιώργος Πολυχρονίου</title>
     <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
@@ -15,6 +15,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260531-polychroniou.mp3</guid>
       <pubDate>Sun, 31 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260531.jpg" alt="G-Poly Groove — 31/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260531-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -24,6 +25,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260830-polychroniou.mp3</guid>
       <pubDate>Sun, 30 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260830.jpg" alt="G-Poly Groove — 30/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260830-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -33,6 +35,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261129-polychroniou.mp3</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261129.jpg" alt="G-Poly Groove — 29/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261129-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -42,6 +45,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260329-polychroniou.mp3</guid>
       <pubDate>Sun, 29 Mar 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260329.jpg" alt="G-Poly Groove — 29/03/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260329-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -51,6 +55,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/06/20260628-polychroniou.mp3</guid>
       <pubDate>Sun, 28 Jun 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260628.jpg" alt="G-Poly Groove — 28/06/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/06/20260628-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -60,6 +65,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260927-polychroniou.mp3</guid>
       <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260927.jpg" alt="G-Poly Groove — 27/09/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260927-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -69,6 +75,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/07/20260726-polychroniou.mp3</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260726.jpg" alt="G-Poly Groove — 26/07/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/07/20260726-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -78,6 +85,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/04/20260426-polychroniou.mp3</guid>
       <pubDate>Sun, 26 Apr 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260426.jpg" alt="G-Poly Groove — 26/04/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/04/20260426-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -87,6 +95,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/10/20261025-polychroniou.mp3</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261025.jpg" alt="G-Poly Groove — 25/10/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/10/20261025-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -96,6 +105,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/01/20260125-polychroniou.mp3</guid>
       <pubDate>Sun, 25 Jan 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260125.jpg" alt="G-Poly Groove — 25/01/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/01/20260125-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -105,6 +115,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260524-polychroniou.mp3</guid>
       <pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260524.jpg" alt="G-Poly Groove — 24/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260524-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -114,6 +125,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260823-polychroniou.mp3</guid>
       <pubDate>Sun, 23 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260823.jpg" alt="G-Poly Groove — 23/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260823-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -123,6 +135,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261122-polychroniou.mp3</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261122.jpg" alt="G-Poly Groove — 22/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261122-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -132,6 +145,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260322-polychroniou.mp3</guid>
       <pubDate>Sun, 22 Mar 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260322.jpg" alt="G-Poly Groove — 22/03/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260322-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -141,6 +155,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260222-polychroniou.mp3</guid>
       <pubDate>Sun, 22 Feb 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260222.jpg" alt="G-Poly Groove — 22/02/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260222-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -150,6 +165,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/06/20260621-polychroniou.mp3</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260621.jpg" alt="G-Poly Groove — 21/06/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/06/20260621-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -159,6 +175,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260920-polychroniou.mp3</guid>
       <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260920.jpg" alt="G-Poly Groove — 20/09/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260920-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -168,6 +185,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/12/20261220-polychroniou.mp3</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261220.jpg" alt="G-Poly Groove — 20/12/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/12/20261220-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -177,6 +195,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/07/20260719-polychroniou.mp3</guid>
       <pubDate>Sun, 19 Jul 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260719.jpg" alt="G-Poly Groove — 19/07/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/07/20260719-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -186,6 +205,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/04/20260419-polychroniou.mp3</guid>
       <pubDate>Sun, 19 Apr 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260419.jpg" alt="G-Poly Groove — 19/04/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/04/20260419-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -195,6 +215,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/01/20260118-polychroniou.mp3</guid>
       <pubDate>Sun, 18 Jan 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260118.jpg" alt="G-Poly Groove — 18/01/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/01/20260118-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -204,6 +225,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260517-polychroniou.mp3</guid>
       <pubDate>Sun, 17 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260517.jpg" alt="G-Poly Groove — 17/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260517-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -213,6 +235,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260816-polychroniou.mp3</guid>
       <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260816.jpg" alt="G-Poly Groove — 16/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260816-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -222,6 +245,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261115-polychroniou.mp3</guid>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261115.jpg" alt="G-Poly Groove — 15/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261115-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -231,6 +255,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260315-polychroniou.mp3</guid>
       <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260315.jpg" alt="G-Poly Groove — 15/03/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260315-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -240,6 +265,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260215-polychroniou.mp3</guid>
       <pubDate>Sun, 15 Feb 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260215.jpg" alt="G-Poly Groove — 15/02/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260215-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -249,6 +275,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/06/20260614-polychroniou.mp3</guid>
       <pubDate>Sun, 14 Jun 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260614.jpg" alt="G-Poly Groove — 14/06/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/06/20260614-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -258,6 +285,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260913-polychroniou.mp3</guid>
       <pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260913.jpg" alt="G-Poly Groove — 13/09/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260913-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -267,6 +295,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/12/20261213-polychroniou.mp3</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261213.jpg" alt="G-Poly Groove — 13/12/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/12/20261213-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -276,6 +305,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/07/20260712-polychroniou.mp3</guid>
       <pubDate>Sun, 12 Jul 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260712.jpg" alt="G-Poly Groove — 12/07/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/07/20260712-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -285,6 +315,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/04/20260412-polychroniou.mp3</guid>
       <pubDate>Sun, 12 Apr 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260412.jpg" alt="G-Poly Groove — 12/04/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/04/20260412-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -294,6 +325,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/10/20261011-polychroniou.mp3</guid>
       <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261011.jpg" alt="G-Poly Groove — 11/10/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/10/20261011-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -303,6 +335,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/01/20260111-polychroniou.mp3</guid>
       <pubDate>Sun, 11 Jan 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260111.jpg" alt="G-Poly Groove — 11/01/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/01/20260111-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -312,6 +345,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260510-polychroniou.mp3</guid>
       <pubDate>Sun, 10 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260510.jpg" alt="G-Poly Groove — 10/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260510-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -321,6 +355,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260809-polychroniou.mp3</guid>
       <pubDate>Sun, 09 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260809.jpg" alt="G-Poly Groove — 09/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260809-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -330,6 +365,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261108-polychroniou.mp3</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261108.jpg" alt="G-Poly Groove — 08/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261108-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -339,6 +375,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260308-polychroniou.mp3</guid>
       <pubDate>Sun, 08 Mar 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260308.jpg" alt="G-Poly Groove — 08/03/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260308-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -348,6 +385,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260208-polychroniou.mp3</guid>
       <pubDate>Sun, 08 Feb 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260208.jpg" alt="G-Poly Groove — 08/02/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260208-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -357,6 +395,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/06/20260607-polychroniou.mp3</guid>
       <pubDate>Sun, 07 Jun 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260607.jpg" alt="G-Poly Groove — 07/06/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/06/20260607-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -366,6 +405,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260906-polychroniou.mp3</guid>
       <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260906.jpg" alt="G-Poly Groove — 06/09/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260906-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -375,6 +415,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/12/20261206-polychroniou.mp3</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261206.jpg" alt="G-Poly Groove — 06/12/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/12/20261206-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -384,6 +425,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/07/20260705-polychroniou.mp3</guid>
       <pubDate>Sun, 05 Jul 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260705.jpg" alt="G-Poly Groove — 05/07/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/07/20260705-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -393,6 +435,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/04/20260405-polychroniou.mp3</guid>
       <pubDate>Sun, 05 Apr 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260405.jpg" alt="G-Poly Groove — 05/04/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/04/20260405-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -402,6 +445,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/10/20261004-polychroniou.mp3</guid>
       <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261004.jpg" alt="G-Poly Groove — 04/10/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/10/20261004-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -411,6 +455,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/01/20260104-polychroniou.mp3</guid>
       <pubDate>Sun, 04 Jan 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260104.jpg" alt="G-Poly Groove — 04/01/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/01/20260104-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -420,6 +465,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260503-polychroniou.mp3</guid>
       <pubDate>Sun, 03 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260503.jpg" alt="G-Poly Groove — 03/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260503-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -429,6 +475,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260802-polychroniou.mp3</guid>
       <pubDate>Sun, 02 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260802.jpg" alt="G-Poly Groove — 02/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260802-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -438,6 +485,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/10/20261101-polychroniou.mp3</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261101.jpg" alt="G-Poly Groove — 01/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/10/20261101-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -447,6 +495,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260201-polychroniou.mp3</guid>
       <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260201.jpg" alt="G-Poly Groove — 01/02/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260201-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -456,6 +505,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/10/20261031-polychroniou.mp3</guid>
       <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261031.jpg" alt="G-Poly Groove — 31/10/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/10/20261031-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -465,6 +515,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260530-polychroniou.mp3</guid>
       <pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260530.jpg" alt="G-Poly Groove — 30/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260530-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -474,6 +525,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260829-polychroniou.mp3</guid>
       <pubDate>Sat, 29 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260829.jpg" alt="G-Poly Groove — 29/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260829-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -483,6 +535,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261128-polychroniou.mp3</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261128.jpg" alt="G-Poly Groove — 28/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261128-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -492,6 +545,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260328-polychroniou.mp3</guid>
       <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260328.jpg" alt="G-Poly Groove — 28/03/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260328-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -501,6 +555,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260228-polychroniou.mp3</guid>
       <pubDate>Sat, 28 Feb 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260228.jpg" alt="G-Poly Groove — 28/02/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260228-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -510,6 +565,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/06/20260627-polychroniou.mp3</guid>
       <pubDate>Sat, 27 Jun 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260627.jpg" alt="G-Poly Groove — 27/06/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/06/20260627-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -519,6 +575,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260926-polychroniou.mp3</guid>
       <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260926.jpg" alt="G-Poly Groove — 26/09/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260926-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -528,6 +585,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/07/20260725-polychroniou.mp3</guid>
       <pubDate>Sat, 25 Jul 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260725.jpg" alt="G-Poly Groove — 25/07/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/07/20260725-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -537,6 +595,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/04/20260425-polychroniou.mp3</guid>
       <pubDate>Sat, 25 Apr 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260425.jpg" alt="G-Poly Groove — 25/04/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/04/20260425-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -546,6 +605,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/10/20261024-polychroniou.mp3</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261024.jpg" alt="G-Poly Groove — 24/10/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/10/20261024-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -555,6 +615,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260822-polychroniou.mp3</guid>
       <pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260822.jpg" alt="G-Poly Groove — 22/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260822-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -564,6 +625,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261121-polychroniou.mp3</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261121.jpg" alt="G-Poly Groove — 21/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261121-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -573,6 +635,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260321-polychroniou.mp3</guid>
       <pubDate>Sat, 21 Mar 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260321.jpg" alt="G-Poly Groove — 21/03/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260321-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -582,6 +645,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260221-polychroniou.mp3</guid>
       <pubDate>Sat, 21 Feb 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260221.jpg" alt="G-Poly Groove — 21/02/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260221-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -591,6 +655,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/06/20260620-polychroniou.mp3</guid>
       <pubDate>Sat, 20 Jun 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260620.jpg" alt="G-Poly Groove — 20/06/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/06/20260620-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -600,6 +665,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260919-polychroniou.mp3</guid>
       <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260919.jpg" alt="G-Poly Groove — 19/09/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260919-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -609,6 +675,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/12/20261219-polychroniou.mp3</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261219.jpg" alt="G-Poly Groove — 19/12/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/12/20261219-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -618,6 +685,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/07/20260718-polychroniou.mp3</guid>
       <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260718.jpg" alt="G-Poly Groove — 18/07/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/07/20260718-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -627,6 +695,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/04/20260418-polychroniou.mp3</guid>
       <pubDate>Sat, 18 Apr 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260418.jpg" alt="G-Poly Groove — 18/04/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/04/20260418-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -636,6 +705,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/10/20261017-polychroniou.mp3</guid>
       <pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261017.jpg" alt="G-Poly Groove — 17/10/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/10/20261017-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -645,6 +715,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/01/20260117-polychroniou.mp3</guid>
       <pubDate>Sat, 17 Jan 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260117.jpg" alt="G-Poly Groove — 17/01/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/01/20260117-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -654,6 +725,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260516-polychroniou.mp3</guid>
       <pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260516.jpg" alt="G-Poly Groove — 16/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260516-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -663,6 +735,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/07/20260815-polychroniou.mp3</guid>
       <pubDate>Sat, 15 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260815.jpg" alt="G-Poly Groove — 15/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/07/20260815-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -672,6 +745,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261114-polychroniou.mp3</guid>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261114.jpg" alt="G-Poly Groove — 14/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261114-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -681,6 +755,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260314-polychroniou.mp3</guid>
       <pubDate>Sat, 14 Mar 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260314.jpg" alt="G-Poly Groove — 14/03/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260314-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -690,6 +765,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260214-polychroniou.mp3</guid>
       <pubDate>Sat, 14 Feb 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260214.jpg" alt="G-Poly Groove — 14/02/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260214-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -699,6 +775,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/06/20260613-polychroniou.mp3</guid>
       <pubDate>Sat, 13 Jun 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260613.jpg" alt="G-Poly Groove — 13/06/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/06/20260613-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -708,6 +785,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260912-polychroniou.mp3</guid>
       <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260912.jpg" alt="G-Poly Groove — 12/09/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260912-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -717,6 +795,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/12/20261212-polychroniou.mp3</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261212.jpg" alt="G-Poly Groove — 12/12/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/12/20261212-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -726,6 +805,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/07/20260711-polychroniou.mp3</guid>
       <pubDate>Sat, 11 Jul 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260711.jpg" alt="G-Poly Groove — 11/07/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/07/20260711-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -735,6 +815,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/10/20261010-polychroniou.mp3</guid>
       <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261010.jpg" alt="G-Poly Groove — 10/10/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/10/20261010-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -744,6 +825,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/01/20260110-polychroniou.mp3</guid>
       <pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260110.jpg" alt="G-Poly Groove — 10/01/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/01/20260110-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -753,6 +835,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260509-polychroniou.mp3</guid>
       <pubDate>Sat, 09 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260509.jpg" alt="G-Poly Groove — 09/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260509-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -762,6 +845,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261107-polychroniou.mp3</guid>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261107.jpg" alt="G-Poly Groove — 07/11/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261107-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -771,6 +855,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260307-polychroniou.mp3</guid>
       <pubDate>Sat, 07 Mar 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260307.jpg" alt="G-Poly Groove — 07/03/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260307-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -780,6 +865,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260207-polychroniou.mp3</guid>
       <pubDate>Sat, 07 Feb 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260207.jpg" alt="G-Poly Groove — 07/02/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260207-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -789,6 +875,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260606-polychroniou.mp3</guid>
       <pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260606.jpg" alt="G-Poly Groove — 06/06/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260606-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -798,6 +885,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260905-polychroniou.mp3</guid>
       <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260905.jpg" alt="G-Poly Groove — 05/09/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260905-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -807,6 +895,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/11/20261205-polychroniou.mp3</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261205.jpg" alt="G-Poly Groove — 05/12/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/11/20261205-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -816,6 +905,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/03/20260404-polychroniou.mp3</guid>
       <pubDate>Sat, 04 Apr 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260404.jpg" alt="G-Poly Groove — 04/04/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/03/20260404-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -825,6 +915,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20261003-polychroniou.mp3</guid>
       <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261003.jpg" alt="G-Poly Groove — 03/10/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20261003-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -834,6 +925,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2025/12/20260103-polychroniou.mp3</guid>
       <pubDate>Sat, 03 Jan 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260103.jpg" alt="G-Poly Groove — 03/01/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2025/12/20260103-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -843,6 +935,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/04/20260502-polychroniou.mp3</guid>
       <pubDate>Sat, 02 May 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260502.jpg" alt="G-Poly Groove — 02/05/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/04/20260502-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
     <item>
@@ -852,6 +945,7 @@
       <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260801-polychroniou.mp3</guid>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260801.jpg" alt="G-Poly Groove — 01/08/2026" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260801-polychroniou.mp3" length="0" type="audio/mpeg" />
     </item>
   </channel>

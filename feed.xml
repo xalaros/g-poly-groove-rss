@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>G-Poly Groove — Γιώργος Πολυχρονίου</title>
+    <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+    <description>Όλες οι διαθέσιμες εκπομπές G-Poly Groove από το Kosmos της ΕΡΤ.</description>
+    <language>el-GR</language>
+    <itunes:author>Γιώργος Πολυχρονίου</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>G-Poly Groove — 20/05/2026</title>
+      <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+      <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/05/20260516-polychroniou.mp3</guid>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+      <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/05/20260516-polychroniou.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>G-Poly Groove — 20/08/2026</title>
+      <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+      <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260816-polychroniou.mp3</guid>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260816-polychroniou.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>G-Poly Groove — 20/08/2026</title>
+      <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+      <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260801-polychroniou.mp3</guid>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260801-polychroniou.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>G-Poly Groove — 20/08/2026</title>
+      <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+      <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/08/20260829-polychroniou.mp3</guid>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/08/20260829-polychroniou.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>G-Poly Groove — 20/09/2026</title>
+      <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+      <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/09/20260912-polychroniou.mp3</guid>
+      <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/09/20260912-polychroniou.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>G-Poly Groove — 20/12/2026</title>
+      <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+      <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/12/20261220-polychroniou.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/12/20261220-polychroniou.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>G-Poly Groove — 20/02/2026</title>
+      <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+      <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/02/20260201-polychroniou.mp3</guid>
+      <pubDate>Fri, 20 Feb 2026 00:00:00 +0000</pubDate>
+      <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/02/20260201-polychroniou.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -13,7 +13,7 @@ from bs4 import BeautifulSoup
 SHOW_URL = "https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/"
 OUT = Path("feed.xml")
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; GPolyGrooveRSS/1.0)"}
-DATE_RE = re.compile(r"(20\d{2})[/_-]?(\d{2})[/_-]?(\d{2})")
+DATE_RE = re.compile(r"/(20\d{2})(\d{2})(\d{2})-polychroniou\.mp3(?:$|\?)", re.I)
 KNOWN = [
     "https://www.ertecho.gr/wp-content/uploads/2026/12/20261220-polychroniou.mp3",
     "https://www.ertecho.gr/wp-content/uploads/2026/09/20260912-polychroniou.mp3",

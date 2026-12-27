@@ -150,7 +150,7 @@ def discover_archive_pages(session):
             href = urljoin(page_url, a["href"]).split("#", 1)[0]
             if ("ertecho.gr" in href and
                     "/radio/kosmos/show/g-poly-groove/" in href and
-                    re.search(r"/page/\\d+/?$", href) and
+                    re.search(r"/page/\d+/?$", href) and
                     href not in visited and href not in pending):
                 pending.append(href)
         for link in soup.find_all("link", rel=True, href=True):
@@ -291,7 +291,7 @@ def main():
         ET.SubElement(item, "enclosure", {"url": url, "length": "0", "type": "audio/mpeg"})
 
     ET.indent(rss, space="  ")
-    OUT.write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\\n' + ET.tostring(rss, encoding="utf-8"))
+    OUT.write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="utf-8"))
     print(f"Created {OUT} with {len(items)} episodes.")
 
 if __name__ == "__main__":

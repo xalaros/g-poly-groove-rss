@@ -125,16 +125,16 @@ def load_old_items():
     except (ET.ParseError, OSError):
         return {}
 
-def main():
-    make_master_cover()
-    session = requests.Session()
-    session.headers.update(HEADERS)
-    audio_urls = set(KNOWN)
-    episode_pages = set()
-
-    # ERT exposes six archive pages for this show. Read all of them explicitly.
-    for page_no in range(1, 7):
-        page_url = SHOW_URL if page_no == 1 else urljoin(SHOW_URL, f"page/{page_no}/")
+def discover_archive_pages(session):
+    """Discover every page in the show's archive from its own pagination links."""
+    pending = [SHOW_URL]
+    visited = set()
+    pages = []
+    while pending and len(visited) < 40:
+        page_url = pending.pop(0)
+        if page_url in visited:
+            continue
+        visited.add(page_url)
         try:
             response = session.get(page_url, timeout=30)
             response.raise_for_status()
@@ -142,18 +142,62 @@ def main():
             print(f"Skipping archive {page_url}: {exc}")
             continue
 
+        pages.append((page_url, response.text))
         soup = BeautifulSoup(response.text, "html.parser")
+        # Follow pagination links actually advertised by ERT instead of assuming
+        # a fixed number of archive pages.
         for a in soup.find_all("a", href=True):
-            href = urljoin(page_url, a["href"])
-            if "ertecho.gr" in href and "/ondemand/" in href and "g-poly-groove" in href.lower():
-                episode_pages.add(href.split("#", 1)[0])
+            href = urljoin(page_url, a["href"]).split("#", 1)[0]
+            if ("ertecho.gr" in href and
+                    "/radio/kosmos/show/g-poly-groove/" in href and
+                    re.search(r"/page/\\d+/?$", href) and
+                    href not in visited and href not in pending):
+                pending.append(href)
+        for link in soup.find_all("link", rel=True, href=True):
+            rel = link.get("rel", [])
+            if isinstance(rel, str):
+                rel = [rel]
+            if "next" in [x.lower() for x in rel]:
+                href = urljoin(page_url, link["href"]).split("#", 1)[0]
+                if href not in visited and href not in pending:
+                    pending.append(href)
+    print(f"Discovered {len(pages)} archive pages.")
+    return pages
 
-        # Some ERT templates place audio URLs in inline scripts/JSON rather than <audio>.
-        for match in re.findall(r'https?://[^"\'\s<>]+?\.mp3(?:\?[^"\'\s<>]*)?', response.text, re.I):
-            if "polychroniou" in match.lower():
-                audio_urls.add(match.rstrip("\\\\),;"))
 
-    print(f"Found {len(episode_pages)} episode pages across the archive.")
+def main():
+    make_master_cover()
+    session = requests.Session()
+    session.headers.update(HEADERS)
+    audio_urls = set(KNOWN)
+    episode_pages = set()
+
+    archive_pages = discover_archive_pages(session)
+    for page_url, page_html in archive_pages:
+        soup = BeautifulSoup(page_html, "html.parser")
+        for a in soup.find_all("a", href=True):
+            href = urljoin(page_url, a["href"]).split("#", 1)[0]
+            label = " ".join(a.get_text(" ", strip=True).split()).lower()
+            is_show_episode = (
+                "/ondemand/" in href.lower() and
+                ("g-poly-groove" in href.lower() or
+                 "g-poly groove" in label or
+                 "γιωργοσ πολυχρονιου" in label or
+                 "γιώργος πολυχρονίου" in label)
+            )
+            if "ertecho.gr" in href and is_show_episode:
+                episode_pages.add(href)
+
+        # ERT sometimes publishes the MP3 directly in archive-page metadata.
+        for match in re.findall(
+            r'https?://[^"\\'\\s<>]+?\\.mp3(?:\\?[^"\\'\\s<>]*)?',
+            page_html, re.I
+        ):
+            clean = match.rstrip("\\\\),;")
+            if "polychroniou" in clean.lower():
+                audio_urls.add(clean)
+
+    print(f"Found {len(episode_pages)} episode pages across the discovered archive.")
     for episode_url in sorted(episode_pages):
         try:
             response = session.get(episode_url, timeout=30)
@@ -162,8 +206,10 @@ def main():
             print(f"Skipping episode {episode_url}: {exc}")
             continue
 
-        # Match the MP3 even when it is embedded in an audio-player script.
-        for match in re.findall(r'https?://[^"\'\s<>]+?\.mp3(?:\?[^"\'\s<>]*)?', response.text, re.I):
+        for match in re.findall(
+            r'https?://[^"\\'\\s<>]+?\\.mp3(?:\\?[^"\\'\\s<>]*)?',
+            response.text, re.I
+        ):
             clean = match.rstrip("\\\\),;")
             if "polychroniou" in clean.lower():
                 audio_urls.add(clean)
@@ -176,7 +222,15 @@ def main():
                 if clean.lower().endswith(".mp3") and "polychroniou" in clean.lower():
                     audio_urls.add(clean)
 
-    # Keep every previously published item, including items no longer in ERT's archive.
+        # Also inspect common metadata attributes used by embedded ERT players.
+        for tag in soup.find_all(True):
+            for attr in ("data-src", "data-audio", "data-url"):
+                raw = tag.get(attr)
+                if raw and ".mp3" in raw.lower():
+                    clean = urljoin(episode_url, raw)
+                    if "polychroniou" in clean.lower():
+                        audio_urls.add(clean)
+
     items = load_old_items()
     for url in audio_urls:
         date = episode_date(url)
@@ -216,7 +270,11 @@ def main():
     })
     ET.SubElement(channel, "podcast:guid").text = "38b61a00-6e9f-50f0-b013-4adbf90f8ae0"
 
-    for url, data in sorted(items.items(), key=lambda pair: pair[1].get("pubDate", ""), reverse=True):
+    def sort_key(pair):
+        parsed = episode_date(pair[0])
+        return parsed or datetime.min.replace(tzinfo=timezone.utc)
+
+    for url, data in sorted(items.items(), key=sort_key, reverse=True):
         item = ET.SubElement(channel, "item")
         ET.SubElement(item, "title").text = data["title"]
         date = episode_date(url)
@@ -233,7 +291,7 @@ def main():
         ET.SubElement(item, "enclosure", {"url": url, "length": "0", "type": "audio/mpeg"})
 
     ET.indent(rss, space="  ")
-    OUT.write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="utf-8"))
+    OUT.write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\\n' + ET.tostring(rss, encoding="utf-8"))
     print(f"Created {OUT} with {len(items)} episodes.")
 
 if __name__ == "__main__":

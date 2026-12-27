@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build a podcast RSS feed from the public ERT G-Poly Groove archive."""
+import io
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -48,8 +49,26 @@ def make_master_cover():
     with Image.open(MASTER_COVER_SOURCE) as original:
         image = ImageOps.fit(original.convert("RGB"), (3000, 3000),
                              method=Image.Resampling.LANCZOS)
-        image.save(MASTER_COVER, format="JPEG", quality=95, optimize=True, progressive=True)
-    print(f"Created {MASTER_COVER} as a 3000x3000 JPEG.")
+        # Keep 3000x3000 pixels while targeting Apple's commonly recommended 512 KB limit.
+        encoded = None
+        chosen_quality = None
+        for quality in range(85, 39, -5):
+            buffer = io.BytesIO()
+            image.save(buffer, format="JPEG", quality=quality, subsampling=2,
+                       optimize=True, progressive=True)
+            if buffer.tell() <= 500 * 1024:
+                encoded = buffer.getvalue()
+                chosen_quality = quality
+                break
+        if encoded is None:
+            buffer = io.BytesIO()
+            image.save(buffer, format="JPEG", quality=35, subsampling=2,
+                       optimize=True, progressive=True)
+            encoded = buffer.getvalue()
+            chosen_quality = 35
+        MASTER_COVER.write_bytes(encoded)
+    print(f"Created {MASTER_COVER}: 3000x3000 JPEG, quality={chosen_quality}, "
+          f"size={len(encoded)} bytes.")
 
 
 def make_episode_cover(date):
@@ -170,6 +189,8 @@ def main():
         "version": "2.0",
         "xmlns:itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
         "xmlns:content": "http://purl.org/rss/1.0/modules/content/",
+        "xmlns:atom": "http://www.w3.org/2005/Atom",
+        "xmlns:podcast": "https://podcastindex.org/namespace/1.0",
     })
     channel = ET.SubElement(rss, "channel")
     fields = [
@@ -184,6 +205,13 @@ def main():
         ET.SubElement(channel, tag).text = value
 
     ET.SubElement(channel, "itunes:image", {"href": COVER_URL})
+    ET.SubElement(channel, "itunes:category", {"text": "Music"})
+    ET.SubElement(channel, "atom:link", {
+        "href": "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/feed.xml",
+        "rel": "self",
+        "type": "application/rss+xml",
+    })
+    ET.SubElement(channel, "podcast:guid").text = "38b61a00-6e9f-50f0-b013-4adbf90f8ae0"
 
     for url, data in sorted(items.items(), key=lambda pair: pair[1].get("pubDate", ""), reverse=True):
         item = ET.SubElement(channel, "item")

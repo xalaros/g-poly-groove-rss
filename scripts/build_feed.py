@@ -16,8 +16,8 @@ from bs4 import BeautifulSoup
 SHOW_URL = "https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/"
 OUT = Path("feed.xml")
 MASTER_COVER_SOURCE = Path("cover.jpg")
-MASTER_COVER = Path("cover-normalized.jpg")
-COVER_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover-normalized.jpg"
+MASTER_COVER = Path("cover.jpg")
+COVER_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover.jpg"
 COVERS_DIR = Path("covers")
 COVER_BASE_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; GPolyGrooveRSS/1.0)"}
@@ -66,7 +66,10 @@ def make_master_cover():
                        optimize=True, progressive=True)
             encoded = buffer.getvalue()
             chosen_quality = 8
-        MASTER_COVER.write_bytes(encoded)
+    # Replace the original PNG-disguised-as-JPG only after its pixels are fully read.
+    temp_cover = MASTER_COVER.with_name("cover-converted.tmp")
+    temp_cover.write_bytes(encoded)
+    temp_cover.replace(MASTER_COVER)
     print(f"Created {MASTER_COVER}: 3000x3000 JPEG, quality={chosen_quality}, "
           f"size={len(encoded)} bytes.")
 

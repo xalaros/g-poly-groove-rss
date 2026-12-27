@@ -56,39 +56,54 @@ def load_old_items():
 def main():
     session = requests.Session()
     session.headers.update(HEADERS)
-    queue = [SHOW_URL]
-    visited = set()
     audio_urls = set(KNOWN)
+    episode_pages = set()
 
-    # Crawl the show archive and its linked episode pages.
-    while queue and len(visited) < 80:
-        page_url = queue.pop(0)
-        if page_url in visited:
-            continue
-        visited.add(page_url)
+    # ERT exposes six archive pages for this show. Read all of them explicitly.
+    for page_no in range(1, 7):
+        page_url = SHOW_URL if page_no == 1 else urljoin(SHOW_URL, f"page/{page_no}/")
         try:
             response = session.get(page_url, timeout=30)
             response.raise_for_status()
         except requests.RequestException as exc:
-            print(f"Skipping {page_url}: {exc}")
+            print(f"Skipping archive {page_url}: {exc}")
             continue
 
         soup = BeautifulSoup(response.text, "html.parser")
-        for tag in soup.find_all(["a", "audio", "source"]):
-            raw = tag.get("href") or tag.get("src")
-            if not raw:
-                continue
-            url = urljoin(page_url, raw).split("#", 1)[0]
-            low = url.lower()
-            if low.endswith(".mp3") and "polychroniou" in low:
-                audio_urls.add(url)
-            elif "ertecho.gr" in low and "g-poly-groove" in low:
-                # Include archive pagination and episode pages only.
-                if url not in visited and url not in queue:
-                    if "/page/" in low or "page=" in low or re.search(r"20\d{2}", low):
-                        queue.append(url)
+        for a in soup.find_all("a", href=True):
+            href = urljoin(page_url, a["href"])
+            if "ertecho.gr" in href and "/ondemand/" in href and "g-poly-groove" in href.lower():
+                episode_pages.add(href.split("#", 1)[0])
 
-    # Retain previously found episodes, even if ERT removes archive links.
+        # Some ERT templates place audio URLs in inline scripts/JSON rather than <audio>.
+        for match in re.findall(r'https?://[^"\'\s<>]+?\.mp3(?:\?[^"\'\s<>]*)?', response.text, re.I):
+            if "polychroniou" in match.lower():
+                audio_urls.add(match.rstrip("\\\\),;"))
+
+    print(f"Found {len(episode_pages)} episode pages across the archive.")
+    for episode_url in sorted(episode_pages):
+        try:
+            response = session.get(episode_url, timeout=30)
+            response.raise_for_status()
+        except requests.RequestException as exc:
+            print(f"Skipping episode {episode_url}: {exc}")
+            continue
+
+        # Match the MP3 even when it is embedded in an audio-player script.
+        for match in re.findall(r'https?://[^"\'\s<>]+?\.mp3(?:\?[^"\'\s<>]*)?', response.text, re.I):
+            clean = match.rstrip("\\\\),;")
+            if "polychroniou" in clean.lower():
+                audio_urls.add(clean)
+
+        soup = BeautifulSoup(response.text, "html.parser")
+        for tag in soup.find_all(["audio", "source"]):
+            raw = tag.get("src")
+            if raw:
+                clean = urljoin(episode_url, raw)
+                if clean.lower().endswith(".mp3") and "polychroniou" in clean.lower():
+                    audio_urls.add(clean)
+
+    # Keep every previously published item, including items no longer in ERT's archive.
     items = load_old_items()
     for url in audio_urls:
         date = episode_date(url)

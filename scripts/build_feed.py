@@ -196,7 +196,7 @@ def main():
     fields = [
         ("title", "G-Poly Groove — Γιώργος Πολυχρονίου"),
         ("link", SHOW_URL),
-        ("description", "Όλες οι διαθέσιμες εκπομπές G-Poly Groove από το Kosmos της ΕΡΤ."),
+        ("description", "Όλες οι διαθέσιμες εκπομπές G-Poly Groove τα Σαββατοκύριακα 14:00 - 16:00 από τον Kosmos 93,6 της ΕΡΤ"),
         ("language", "el-GR"),
         ("itunes:author", "Γιώργος Πολυχρονίου"),
         ("itunes:explicit", "false"),

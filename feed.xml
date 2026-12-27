@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>G-Poly Groove — Γιώργος Πολυχρονίου</title>
     <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
@@ -8,6 +8,9 @@
     <itunes:author>Γιώργος Πολυχρονίου</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover-normalized.jpg" />
+    <itunes:category text="Music" />
+    <atom:link href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/feed.xml" rel="self" type="application/rss+xml" />
+    <podcast:guid>38b61a00-6e9f-50f0-b013-4adbf90f8ae0</podcast:guid>
     <item>
       <title>G-Poly Groove — 31/05/2026</title>
       <itunes:image href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20260531.jpg" />

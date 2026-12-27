@@ -14,7 +14,9 @@ from bs4 import BeautifulSoup
 
 SHOW_URL = "https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/"
 OUT = Path("feed.xml")
-COVER_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover.jpg"
+MASTER_COVER_SOURCE = Path("cover.jpg")
+MASTER_COVER = Path("cover-normalized.jpg")
+COVER_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/cover-normalized.jpg"
 COVERS_DIR = Path("covers")
 COVER_BASE_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; GPolyGrooveRSS/1.0)"}
@@ -39,11 +41,22 @@ def episode_date(url):
         return None
 
 
+def make_master_cover():
+    """Normalize the supplied artwork to a real, square JPEG without redesigning it."""
+    if not MASTER_COVER_SOURCE.exists():
+        raise FileNotFoundError("The master cover.jpg is missing.")
+    with Image.open(MASTER_COVER_SOURCE) as original:
+        image = ImageOps.fit(original.convert("RGB"), (3000, 3000),
+                             method=Image.Resampling.LANCZOS)
+        image.save(MASTER_COVER, format="JPEG", quality=95, optimize=True, progressive=True)
+    print(f"Created {MASTER_COVER} as a 3000x3000 JPEG.")
+
+
 def make_episode_cover(date):
     """Create a date-stamped version of the show's master artwork."""
-    source = Path("cover.jpg")
+    source = MASTER_COVER
     if not source.exists():
-        raise FileNotFoundError("The master cover.jpg is missing.")
+        raise FileNotFoundError("The normalized master artwork is missing.")
     COVERS_DIR.mkdir(exist_ok=True)
     output = COVERS_DIR / f"{date.strftime('%Y%m%d')}.jpg"
     with Image.open(source) as original:
@@ -91,6 +104,7 @@ def load_old_items():
         return {}
 
 def main():
+    make_master_cover()
     session = requests.Session()
     session.headers.update(HEADERS)
     audio_urls = set(KNOWN)

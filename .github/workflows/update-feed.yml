@@ -28,7 +28,7 @@ jobs:
         run: python scripts/build_feed.py
       - name: Commit feed when changed
         run: |
-          if ! git diff --quiet -- feed.xml; then
+          if [ -f feed.xml ] && [ -n "$(git status --porcelain -- feed.xml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add feed.xml

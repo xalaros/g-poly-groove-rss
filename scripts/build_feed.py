@@ -4,7 +4,7 @@ import io
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
-from email.utils import format_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -305,14 +305,23 @@ def main():
     })
     ET.SubElement(channel, "podcast:guid").text = "38b61a00-6e9f-50f0-b013-4adbf90f8ae0"
 
+    def item_date(url, data):
+        parsed = episode_date(url)
+        if parsed:
+            return parsed
+        try:
+            return parsedate_to_datetime(data.get("pubDate", ""))
+        except (TypeError, ValueError, OverflowError):
+            return None
+
     def sort_key(pair):
-        parsed = episode_date(pair[0])
+        parsed = item_date(pair[0], pair[1])
         return parsed or datetime.min.replace(tzinfo=timezone.utc)
 
     for url, data in sorted(items.items(), key=sort_key, reverse=True):
         item = ET.SubElement(channel, "item")
         ET.SubElement(item, "title").text = data["title"]
-        date = episode_date(url)
+        date = item_date(url, data)
         episode_cover = make_episode_cover(date) if date else COVER_URL
         ET.SubElement(item, "itunes:image", {"href": episode_cover})
         ET.SubElement(item, "link").text = SHOW_URL

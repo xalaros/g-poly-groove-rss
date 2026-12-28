@@ -21,7 +21,8 @@ COVER_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/co
 COVERS_DIR = Path("covers")
 COVER_BASE_URL = "https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; GPolyGrooveRSS/1.0)"}
-DATE_RE = re.compile(r"/(20\d{2})(\d{2})(\d{2})-polychroniou\.mp3(?:$|\?)", re.I)
+DATE_RE = re.compile(r"/(20\d{2})[-_/]?(\d{2})[-_/]?(\d{2})(?:[-_.?/]|$)", re.I)
+PAGE_DATE_RE = re.compile(r"(?<!\d)(\d{2})[-./](\d{2})[-./](20\d{2})(?!\d)")
 KNOWN = [
     "https://www.ertecho.gr/wp-content/uploads/2026/12/20261220-polychroniou.mp3",
     "https://www.ertecho.gr/wp-content/uploads/2026/09/20260912-polychroniou.mp3",
@@ -33,6 +34,7 @@ KNOWN = [
 ]
 
 def episode_date(url):
+    """Read YYYYMMDD (or YYYY-MM-DD) from an audio URL, regardless of filename."""
     match = DATE_RE.search(url)
     if not match:
         return None
@@ -40,6 +42,45 @@ def episode_date(url):
         return datetime(*map(int, match.groups()), tzinfo=timezone.utc)
     except ValueError:
         return None
+
+
+def episode_page_date(page_url, soup):
+    """Fall back to the date shown in the ERT episode URL/title."""
+    candidates = [page_url]
+    for selector in ("h1", "title"):
+        node = soup.find(selector)
+        if node:
+            candidates.append(node.get_text(" ", strip=True))
+    for candidate in candidates:
+        match = PAGE_DATE_RE.search(candidate)
+        if match:
+            day, month, year = map(int, match.groups())
+            try:
+                return datetime(year, month, day, tzinfo=timezone.utc)
+            except ValueError:
+                pass
+    return None
+
+
+def extract_audio_urls(html, base_url):
+    """Extract MP3 URLs without assuming ERT's filename contains 'polychroniou'."""
+    soup = BeautifulSoup(html, "html.parser")
+    found = set()
+    for match in re.findall(
+        r'https?://[^\s"<>]+\.mp3(?:\?[^\s"<>]*)?',
+        html, re.I
+    ):
+        found.add(match.rstrip("\\),;"))
+    for tag in soup.find_all(["audio", "source"]):
+        raw = tag.get("src")
+        if raw:
+            found.add(urljoin(base_url, raw))
+    for tag in soup.find_all(True):
+        for attr in ("data-src", "data-audio", "data-url"):
+            raw = tag.get(attr)
+            if raw and ".mp3" in raw.lower():
+                found.add(urljoin(base_url, raw))
+    return {url for url in found if ".mp3" in url.lower()}
 
 
 def make_master_cover():
@@ -169,6 +210,7 @@ def main():
     session = requests.Session()
     session.headers.update(HEADERS)
     audio_urls = set(KNOWN)
+    audio_dates = {}
     episode_pages = set()
 
     archive_pages = discover_archive_pages(session)
@@ -187,16 +229,15 @@ def main():
             if "ertecho.gr" in href and is_show_episode:
                 episode_pages.add(href)
 
-        # ERT sometimes publishes the MP3 directly in archive-page metadata.
-        for match in re.findall(
-            r'https?://[^\s"<>]+\.mp3(?:\?[^\s"<>]*)?',
-            page_html, re.I
-        ):
-            clean = match.rstrip("\\),;")
-            if "polychroniou" in clean.lower():
-                audio_urls.add(clean)
+        # Some archive cards expose their audio URL directly in page metadata.
+        for audio_url in extract_audio_urls(page_html, page_url):
+            audio_urls.add(audio_url)
+            found_date = episode_date(audio_url)
+            if found_date:
+                audio_dates[audio_url] = found_date
 
     print(f"Found {len(episode_pages)} episode pages across the discovered archive.")
+    pages_without_audio = []
     for episode_url in sorted(episode_pages):
         try:
             response = session.get(episode_url, timeout=30)
@@ -205,34 +246,29 @@ def main():
             print(f"Skipping episode {episode_url}: {exc}")
             continue
 
-        for match in re.findall(
-            r'https?://[^\s"<>]+\.mp3(?:\?[^\s"<>]*)?',
-            response.text, re.I
-        ):
-            clean = match.rstrip("\\),;")
-            if "polychroniou" in clean.lower():
-                audio_urls.add(clean)
+        page_soup = BeautifulSoup(response.text, "html.parser")
+        page_date = episode_page_date(episode_url, page_soup)
+        page_audio_urls = extract_audio_urls(response.text, episode_url)
+        if not page_audio_urls:
+            pages_without_audio.append(episode_url)
+            print(f"No MP3 URL found on episode page: {episode_url}")
+            continue
 
-        soup = BeautifulSoup(response.text, "html.parser")
-        for tag in soup.find_all(["audio", "source"]):
-            raw = tag.get("src")
-            if raw:
-                clean = urljoin(episode_url, raw)
-                if clean.lower().endswith(".mp3") and "polychroniou" in clean.lower():
-                    audio_urls.add(clean)
+        for audio_url in page_audio_urls:
+            audio_urls.add(audio_url)
+            found_date = episode_date(audio_url) or page_date
+            if found_date:
+                audio_dates[audio_url] = found_date
+            else:
+                print(f"Could not determine episode date for audio URL: {audio_url}")
 
-        # Also inspect common metadata attributes used by embedded ERT players.
-        for tag in soup.find_all(True):
-            for attr in ("data-src", "data-audio", "data-url"):
-                raw = tag.get(attr)
-                if raw and ".mp3" in raw.lower():
-                    clean = urljoin(episode_url, raw)
-                    if "polychroniou" in clean.lower():
-                        audio_urls.add(clean)
+    print(f"Collected {len(audio_urls)} unique audio URLs; "
+          f"{len(audio_dates)} have a usable episode date.")
+    print(f"Episode pages without a discoverable MP3 URL: {len(pages_without_audio)}")
 
     items = load_old_items()
     for url in audio_urls:
-        date = episode_date(url)
+        date = audio_dates.get(url) or episode_date(url)
         if not date:
             continue
         items[url] = {

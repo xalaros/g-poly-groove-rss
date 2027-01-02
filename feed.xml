@@ -12,6 +12,16 @@
     <atom:link href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/feed.xml" rel="self" type="application/rss+xml" />
     <podcast:guid>38b61a00-6e9f-50f0-b013-4adbf90f8ae0</podcast:guid>
     <item>
+      <title>G-Poly Groove — 02/01/2027</title>
+      <itunes:image href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20270102.jpg" />
+      <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>
+      <guid isPermaLink="false">https://www.ertecho.gr/wp-content/uploads/2026/12/20270102-polychroniou.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.</description>
+      <content:encoded>&lt;p&gt;Εκπομπή G-Poly Groove με τον Γιώργο Πολυχρονίου από το Kosmos της ΕΡΤ.&lt;/p&gt;&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20270102.jpg" alt="G-Poly Groove — 02/01/2027" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.ertecho.gr/wp-content/uploads/2026/12/20270102-polychroniou.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
       <title>G-Poly Groove — 27/12/2026</title>
       <itunes:image href="https://raw.githubusercontent.com/xalaros/g-poly-groove-rss/main/covers/20261227.jpg" />
       <link>https://www.ertecho.gr/radio/kosmos/show/g-poly-groove/</link>

@@ -2,7 +2,9 @@ name: Update G-Poly Groove RSS
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    # GitHub cron uses UTC. This window covers 16:00–23:59 in Europe/Athens
+    # in both winter and summer; the first step applies the exact local-time gate.
+    - cron: "*/10 13-21 * * 0,6"
   workflow_dispatch:
   push:
     paths:
@@ -20,17 +22,42 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      - name: Check whether this is within the weekend publishing window
+        id: window
+        shell: bash
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          local_day=$(TZ=Europe/Athens date +%u)
+          local_hour=$(TZ=Europe/Athens date +%H)
+
+          if { [ "$local_day" = "6" ] || [ "$local_day" = "7" ]; } && [ "$local_hour" -ge 16 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Within the Saturday/Sunday publishing window in Europe/Athens."
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Outside the Saturday/Sunday publishing window in Europe/Athens; skipping feed build."
+          fi
+
       - name: Check out repository
+        if: steps.window.outputs.run == 'true'
         uses: actions/checkout@v4
       - name: Set up Python
+        if: steps.window.outputs.run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Install dependencies
+        if: steps.window.outputs.run == 'true'
         run: pip install requests beautifulsoup4 Pillow
       - name: Build RSS feed
+        if: steps.window.outputs.run == 'true'
         run: python scripts/build_feed.py
       - name: Commit feed when changed
+        if: steps.window.outputs.run == 'true'
         run: |
           if [ -f feed.xml ] && [ -n "$(git status --porcelain -- feed.xml covers/ cover.jpg cover-normalized.jpg)" ]; then
             git config user.name "github-actions[bot]"
